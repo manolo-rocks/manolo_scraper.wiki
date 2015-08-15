@@ -1,4 +1,4 @@
-## Usar `extract_first(default='')` en vez de `xpath('xpath_expression').extract()[0]`
+### Usar `extract_first(default='')` en vez de `xpath('xpath_expression').extract()[0]`
 Para mejora la lectura del codigo de las spider es preferible usar el metodo `extract_first` de los selectores.
  
 * http://doc.scrapy.org/en/latest/topics/selectors.html#id1
